@@ -1,23 +1,56 @@
-# XoDos-Stable-Version-for-snapdragon-
-We did NOT create XoDos and do NOT own any rights. It's just a stable version specifically targeted for the snapdragon users
-***Instructions***
-1. All settings are preset according to the best outcome from snapdragon processors.
-2. These settings are tested and twicked for SD680 and above.
-3. Feel free to change drivers if you face any issue.
+# XoDos – Stable Version for Snapdragon  
+**⚠️ Disclaimer:** We did **NOT** create XoDos and do **NOT** own any rights to it.  
+This is simply a *stable, Snapdragon-optimized configuration* tailored for Snapdragon users.
 
-# FAQ
-1️⃣ Is this version stable?
-: well, it depends... honestly.
-2️⃣Is gaming possible in it?
-: In low to mid-range devices, Technically you can staet a game. But it wont be playable 
+---
 
+## 📌 Overview
+This customized build is fine-tuned specifically for Snapdragon processors, with preset configurations designed to deliver the most stable and efficient performance possible.
 
-## Testing Setup ##
-Device 1: Redmi 13 Pro                       (Launched and Working) 🔥Gametest : Positive 
-Device 2: POCO X5                            (Launched and Working) ❌ Gametest : N/A
-Device 3: Infinix Hot 60 Pro                 (Launched and Working) ❌ Gametest : N/A
-Device 4: Motorola Edge 50 Fusion            (Launched and Working) ❌ Gametest : N/A
-Device 5: Iphone XR                            (Not Enough Data)    ❌ Gametest : N/A
-Device 6: Galaxy S9(Tab)                       (Not Enough Data)    ❌ Gametest : N/A
-Device 7: Samsung Galaxy S23 Ultra           (Launched and Working) 🔥Gametest : Positive
-Device 8: Red magic 10                       (Launched and Working) 🔥Gametest : Positive
+---
+
+## ⚙️ Instructions
+1. **All settings are pre-configured** for optimal performance on Snapdragon processors.  
+2. These presets are tested and tweaked for **Snapdragon 680 and above**.  
+3. You may **switch drivers manually** if you experience issues.
+
+---
+
+## ❓ FAQ
+
+### 1️⃣ Is this version stable?  
+**Answer:**  
+Stability varies by device. In many cases it works smoothly, but not guaranteed for all models.
+
+### 2️⃣ Is gaming possible?  
+**Answer:**  
+On low- to mid-range Snapdragon devices, games may launch but **won’t be playable** due to performance limitations.
+
+---
+
+## 🔬 Testing Setup & Results
+
+| Device | Launch Status | Gaming Test |
+|--------|---------------|-------------|
+| **Redmi 13 Pro** | ✔️ Launched & Working | 🔥 *Positive* |
+| **POCO X5** | ✔️ Launched & Working | ❌ N/A |
+| **Infinix Hot 60 Pro** | ✔️ Launched & Working | ❌ N/A |
+| **Motorola Edge 50 Fusion** | ✔️ Launched & Working | ❌ N/A |
+| **iPhone XR** | ⚠️ Not Enough Data | ❌ N/A |
+| **Galaxy S9 (Tab)** | ⚠️ Not Enough Data | ❌ N/A |
+| **Samsung Galaxy S23 Ultra** | ✔️ Launched & Working | 🔥 *Positive* |
+| **Red Magic 10** | ✔️ Launched & Working | 🔥 *Positive* |
+
+---
+
+## 📝 Notes
+- This configuration aims for **maximum stability** on Snapdragon devices.  
+- Results can vary based on thermal conditions, device firmware, and driver compatibility.  
+- High-end Snapdragon devices show the best gaming performance.
+
+---
+
+## 📄 License
+This project does **not** claim ownership of XoDos. All rights belong to their respective developers.
+
+---
